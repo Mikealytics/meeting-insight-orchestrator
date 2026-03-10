@@ -1,4 +1,7 @@
-# Meeting Insight Orchestrator
+<h1>
+  Meeting Insight Orchestrator
+  <img src="ui/public/brand/meeting-insight-logo.svg" alt="Meeting Insight Orchestrator Icon" width="75" height="75" style="vertical-align: middle; margin-left: 10px;" />
+</h1>
 
 Meeting Insight Orchestrator is an AI-enabled workflow application for turning Webex recordings and transcripts into structured, LLM-ready meeting outputs.
 
@@ -8,8 +11,6 @@ It reduces a repetitive manual sequence into a focused 4-step flow:
 2. Load meetings
 3. Open a transcript workspace
 4. Copy the prepared prompt + transcript into your approved LLM client
-
-Designed and built by Michael Joyce.
 
 ## Why It Exists
 
