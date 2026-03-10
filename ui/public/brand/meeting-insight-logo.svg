@@ -1,0 +1,96 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGlow" x1="366" y1="188" x2="503" y2="319" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BDF5FF"/>
+      <stop offset="1" stop-color="#11B5E8" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="docStroke" x1="18" y1="28" x2="226" y2="294" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2068BF"/>
+      <stop offset="1" stop-color="#1A4F95"/>
+    </linearGradient>
+    <linearGradient id="lineBlue" x1="243" y1="100" x2="291" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2C73E2"/>
+      <stop offset="1" stop-color="#205FC8"/>
+    </linearGradient>
+    <linearGradient id="lineTeal" x1="266" y1="243" x2="292" y2="273" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A89A5"/>
+      <stop offset="1" stop-color="#08A2A6"/>
+    </linearGradient>
+    <linearGradient id="lineGreen" x1="256" y1="302" x2="288" y2="290" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F9B40"/>
+      <stop offset="1" stop-color="#1EC85C"/>
+    </linearGradient>
+    <radialGradient id="blueNode" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(261 92) rotate(90) scale(48)">
+      <stop stop-color="#1893FF"/>
+      <stop offset="1" stop-color="#1761CF"/>
+    </radialGradient>
+    <radialGradient id="navyNode" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(199 203) rotate(90) scale(45)">
+      <stop stop-color="#1B4E99"/>
+      <stop offset="1" stop-color="#123B78"/>
+    </radialGradient>
+    <radialGradient id="tealNode" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(305 203) rotate(90) scale(45)">
+      <stop stop-color="#1FC3BE"/>
+      <stop offset="1" stop-color="#1493AF"/>
+    </radialGradient>
+    <radialGradient id="greenNode" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(263 298) rotate(90) scale(42)">
+      <stop stop-color="#2CD95B"/>
+      <stop offset="1" stop-color="#0AAB42"/>
+    </radialGradient>
+    <linearGradient id="ringOuter" x1="60" y1="244" x2="171" y2="244" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0074D6"/>
+      <stop offset="1" stop-color="#0C47A8"/>
+    </linearGradient>
+    <radialGradient id="ringCore" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(119 244) rotate(90) scale(29)">
+      <stop stop-color="#7FD2FF"/>
+      <stop offset="1" stop-color="#2A7ED6"/>
+    </radialGradient>
+    <linearGradient id="sparkBlue" x1="355" y1="190" x2="440" y2="274" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3DC7FF"/>
+      <stop offset="1" stop-color="#146DE3"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F245A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <circle cx="418" cy="244" r="92" fill="url(#bgGlow)"/>
+
+  <g filter="url(#softShadow)">
+    <path d="M46 95L73 66H186C197 66 206 75 206 86V315C206 326 197 335 186 335H56C45 335 36 326 36 315V108L46 95Z" fill="#F8FBFF" stroke="url(#docStroke)" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M46 97H73V70" stroke="#1E60B1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="95" y="106" width="78" height="11" rx="5.5" fill="#8EAED2"/>
+    <rect x="66" y="140" width="96" height="11" rx="5.5" fill="#8EAED2"/>
+    <rect x="66" y="174" width="82" height="11" rx="5.5" fill="#8EAED2"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <circle cx="261" cy="92" r="36" fill="url(#blueNode)" stroke="#F4FAFF" stroke-width="4"/>
+    <circle cx="199" cy="203" r="35" fill="url(#navyNode)" stroke="#F4FAFF" stroke-width="4"/>
+    <circle cx="305" cy="203" r="35" fill="url(#tealNode)" stroke="#F4FAFF" stroke-width="4"/>
+    <circle cx="263" cy="298" r="33" fill="url(#greenNode)" stroke="#F4FAFF" stroke-width="4"/>
+
+    <path d="M220 175L246 129" stroke="url(#lineBlue)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M276 129L298 167" stroke="url(#lineBlue)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M232 223L247 241" stroke="url(#lineTeal)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M287 241L274 270" stroke="url(#lineGreen)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M173 203H160C149 203 140 212 140 223V246" stroke="#2A77CC" stroke-width="8" stroke-linecap="round"/>
+    <path d="M340 203H348C359 203 368 212 368 223V246" stroke="#2A77CC" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <circle cx="115" cy="244" r="56" fill="url(#ringOuter)"/>
+    <circle cx="115" cy="244" r="36" fill="url(#ringCore)"/>
+    <path d="M116 226C124 210 147 214 150 230C154 248 139 262 119 266C92 271 78 250 82 233C85 221 94 214 104 215C110 216 113 220 116 226Z" fill="#34C542"/>
+    <path d="M113 205C126 196 145 203 148 217C152 236 136 250 116 253C92 257 75 241 78 223C80 212 88 206 97 205C104 205 108 207 113 205Z" fill="#5DBAFF"/>
+    <path d="M94 243C100 227 118 229 124 238C131 248 128 263 114 271C96 282 76 272 72 255C69 243 74 232 83 229C89 227 93 229 94 243Z" fill="#1D5EBB"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M389 203L399 234L430 244L399 254L389 285L379 254L348 244L379 234L389 203Z" fill="url(#sparkBlue)"/>
+    <circle cx="343" cy="224" r="7" fill="#E9FBFF"/>
+    <circle cx="350" cy="276" r="6" fill="#E9FBFF"/>
+    <circle cx="436" cy="220" r="7" fill="#E9FBFF"/>
+    <circle cx="442" cy="266" r="6" fill="#E9FBFF"/>
+    <circle cx="408" cy="300" r="6" fill="#E9FBFF"/>
+  </g>
+</svg>

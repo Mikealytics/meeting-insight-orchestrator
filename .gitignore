@@ -1,0 +1,49 @@
+# Backend
+backend/.venv/
+backend/.data/
+.venv/
+.data/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.env
+.env.local
+.env.*
+!.env.example
+
+# UI
+ui/node_modules/
+ui/.next/
+ui/.next.bak/
+ui/out/
+ui/test-results/
+playwright-report/
+coverage/
+*.tsbuildinfo
+.eslintcache
+
+# OS
+.DS_Store
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs / runtime data
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local database and encrypted settings artifacts
+**/app.db
+**/*.db
+**/*.sqlite
+**/secrets.enc.json
+**/secrets.key
