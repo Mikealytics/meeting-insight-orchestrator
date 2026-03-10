@@ -6,7 +6,7 @@ Use this checklist before pushing Meeting Insight Orchestrator to a public repos
 
 - [ ] Verify no real secrets remain in tracked files.
 - [ ] Verify `.env` is ignored.
-- [ ] Verify [`.env.example`](/Users/mijoyce/Code/2026/GetTranscript/.env.example) contains placeholders only.
+- [ ] Verify [`.env.example`](../.env.example) contains placeholders only.
 - [ ] Verify no customer data, transcript text, meeting metadata, or encrypted local state remains in the repo.
 - [ ] Verify diagnostics responses remain redacted.
 - [ ] Verify production and debug logs are acceptable for public review.

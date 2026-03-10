@@ -29,8 +29,8 @@ Designed and built by Michael Joyce.
 
 ## Architecture
 
-- Frontend: Next.js + TypeScript in [`/Users/mijoyce/Code/2026/GetTranscript/ui`](/Users/mijoyce/Code/2026/GetTranscript/ui)
-- Backend: FastAPI + Python in [`/Users/mijoyce/Code/2026/GetTranscript/backend`](/Users/mijoyce/Code/2026/GetTranscript/backend)
+- Frontend: Next.js + TypeScript in [`ui/`](ui)
+- Backend: FastAPI + Python in [`backend/`](backend)
 - Persistence: local SQLite cache + encrypted local secrets file
 - Runtime: recommended local script or optional container startup
 
@@ -46,8 +46,8 @@ Designed and built by Michael Joyce.
 ## Installation
 
 ```bash
-git clone <your-repo-url>
-cd GetTranscript
+git clone https://github.com/Mikealytics/meeting-insight-orchestrator.git
+cd meeting-insight-orchestrator
 cp .env.example .env
 ```
 
@@ -55,7 +55,7 @@ Then update `.env` with your own Webex OAuth client values.
 
 ## Environment Variables
 
-Create a local `.env` file from [`.env.example`](/Users/mijoyce/Code/2026/GetTranscript/.env.example). Do not commit it.
+Create a local `.env` file from [`.env.example`](.env.example). Do not commit it.
 
 | Variable | Required | Purpose | Local default |
 | --- | --- | --- | --- |
@@ -125,15 +125,15 @@ Stop either stack with the matching `down` command.
 
 ## Project Structure
 
-- [`/Users/mijoyce/Code/2026/GetTranscript/backend`](/Users/mijoyce/Code/2026/GetTranscript/backend): FastAPI routes, Webex client, transcript formatting, local storage
-- [`/Users/mijoyce/Code/2026/GetTranscript/ui`](/Users/mijoyce/Code/2026/GetTranscript/ui): Next.js application and operator UI
-- [`/Users/mijoyce/Code/2026/GetTranscript/scripts`](/Users/mijoyce/Code/2026/GetTranscript/scripts): local startup helper
-- [`/Users/mijoyce/Code/2026/GetTranscript/docs`](/Users/mijoyce/Code/2026/GetTranscript/docs): publish checklist and screenshot placeholders
+- [`backend/`](backend): FastAPI routes, Webex client, transcript formatting, local storage
+- [`ui/`](ui): Next.js application and operator UI
+- [`scripts/`](scripts): local startup helper
+- [`docs/`](docs): publish checklist and screenshot placeholders
 
 ## Troubleshooting
 
 - `npm run lint` prompts for setup
-  Use the checked-in ESLint config in this repo. If you still see the prompt, remove local tool caches and rerun from [`/Users/mijoyce/Code/2026/GetTranscript/ui`](/Users/mijoyce/Code/2026/GetTranscript/ui).
+  Use the checked-in ESLint config in this repo. If you still see the prompt, remove local tool caches and rerun from [`ui/`](ui).
 
 - Webex login does not start
   Verify `WEBEX_CLIENT_ID` and `WEBEX_CLIENT_SECRET` are set in `.env` or saved in Settings.
@@ -161,7 +161,7 @@ Stop either stack with the matching `down` command.
 
 ## Screenshots
 
-Screenshot placeholders live under [`/Users/mijoyce/Code/2026/GetTranscript/docs/screenshots`](/Users/mijoyce/Code/2026/GetTranscript/docs/screenshots).
+Screenshot placeholders live under [`docs/screenshots/`](docs/screenshots).
 
 Suggested captures:
 
@@ -179,4 +179,4 @@ Suggested captures:
 
 ## License
 
-This project is released under the MIT License. See [LICENSE](/Users/mijoyce/Code/2026/GetTranscript/LICENSE).
+This project is released under the MIT License. See [LICENSE](LICENSE).
